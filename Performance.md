@@ -7,7 +7,7 @@ A text representation of the graph can be downloaded from https://snap.stanford.
 PathFinder will read the text file and construct the graph in 2.5 seconds
 
 Once the graph is constructed, PathFinder will 
-* perform a depth first search visiting every node in 5 seconds
+* perform a depth first search visiting every node in 3 seconds
 * find shortest path from a node to every other node ( Dijkstra ) in 7 minutes
 
 1. J. Leskovec, L. Adamic and B. Adamic. The Dynamics of Viral Marketing. ACM Transactions on the Web (ACM TWEB), 1(1), 2007.
