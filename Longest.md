@@ -1,5 +1,7 @@
 This option finds a maximum cost path from a source node to a destination through costed links.
 
+**Note:**  This will only work on a directed acyclic graph ( DAG )
+
 # Input
 
 ## format
