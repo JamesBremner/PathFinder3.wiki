@@ -1,4 +1,45 @@
-### Algorithm
+This option finds the probability that an end node can be reached when links are available with specified probability
+
+# Input
+
+## format
+
+The first line specifies the calculation required.  It must contain
+
+`format probs`
+
+
+## Links
+| Column | Description |
+|---|---|
+1 | l for link
+2 | src node name
+3 | dst node name
+4 | probability ( 0.0 to 1.0 )
+
+## end
+| Column | Description |
+|---|---|
+1 | e
+2 | node name
+
+# Example
+
+```
+format probs
+l u c 0.3
+l u d 0.5
+l c a 0.2
+l c b 0.2
+l d b 0.4
+l a v 0.1
+l b v 0.1
+e v
+```
+
+Result 0.0306512
+
+# Algorithm
 
 IF A and B are independent events with probability PA and PB
 
